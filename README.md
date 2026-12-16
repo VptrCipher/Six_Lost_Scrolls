@@ -1,84 +1,150 @@
 # The Six Lost Scrolls
 
-**Nalanda Edition · R8 · Game for Good 2026 · Humanity XP**
+**Nalanda Edition R8 · Game for Good 2026 · Track 3, Humanity XP / Open Innovation**
 
-Meera has six scrolls to find and a grandfather to rescue. Follow the music of Hampi, route water in Dholavira and grow a living bridge in Meghalaya. The decisions you leave behind become the next keeper’s starting point.
+**What do you leave behind for the next keeper?** Meera travels through six regions of India to recover six scrolls and rescue her grandfather. In Meghalaya, the person beside you inherits the living bridge you started, the care you deferred and the note you left. They decide whether to follow it. Chotu, a local AI guide powered by Intel OpenVINO GenAI, can help either player practise a specific idea before they act.
 
-![Meera in the Last Run](docs/R6/pursuit.jpg)
+[Download R8 for Windows](https://github.com/VptrCipher/Six_Lost_Scrolls/archive/refs/heads/main.zip) · [Start the judge demo](#three-minute-judge-demo) · [Open the evidence guide](#evidence-and-reproducibility) · [Full presenter playbook](docs/R8-Demo-Playbook.md)
 
-## Play on a Windows laptop
+![Meera running toward the Last Library in Nalanda](docs/R6/pursuit.jpg)
 
-**Windows 10 or 11, x64 · WebGL 2 · .NET Framework 4.x · Allow 5 GB of free space for setup.**
+## What to judge
 
-1. Choose **Code → Download ZIP** on GitHub. Wait for the entire download. It includes the offline runtime, game art, music and local AI model.
-2. Choose **Extract All** into a short writable directory such as **C:\Games**. Open the extracted folder containing this README.
-3. Double-click **START GAME.cmd**. The first launch assembles nine package parts, verifies the SHA-256 checksum and extracts the game. Leave the window open until the launcher appears.
-4. Select **Play game** for the story or **Explore AI Experience** for the short demo. Later launches can use **Six Lost Scrolls\Launchpad.exe** directly.
+| Track 3 focus | What you can do in R8 | Where to verify it |
+| --- | --- | --- |
+| **Creativity and gameplay innovation** | Inherit a bridge another person shaped. Inspect their note, choose what needs care and try a fresh layout on your own. | **F6 → Two keepers · Pass the bridge** |
+| **Meaningful Intel technology integration** | Keep the puzzle state fixed, change the question and inspect which playable exercise OpenVINO selects. Compare it with fixed guidance. | **Ask Chotu → Intel AI → F8** inside practice |
+| **Real-world relevance and potential impact** | Connect a decision about growth or maintenance to a cultural source, then apply the idea on a new board and answer a recall question. | **F7 → Heritage Passport** and **Judge Desk → Classroom activity** |
+| **Technical execution and measurable demonstration** | Start from the portable package, run local inference, inspect its worker and export a session that opens offline. | **F8 → Test local AI / Compare 60 questions** and **Session report → Evidence** |
 
-No developer tools, Git LFS, API key or model download are required to play. The build is unsigned. Follow the laptop’s application policy. Do not run from inside the ZIP. Keep the Game folder beside Launchpad.exe.
+The campaign, AI tour and Judge Desk are included. R8 builds on the earlier Six Lost Scrolls adventure. The [Track 3 upgrade plan](docs/Track-3-Upgrade-Plan.md) records the original design and proposed targets. This README describes the playable R8 build and the evidence available for it.
 
-**Moving between laptops?** Once prepared, the complete **Six Lost Scrolls** folder is portable. Copy that entire folder to the other laptop and run Launchpad.exe. Personal saves stay on the original machine.
+## Run R8 on Windows
 
-## Three things to try in the AI tour
+**Requirements** — Windows 10 or 11 x64, WebGL 2, .NET Framework 4.x and about 5 GB free for setup. The complete GitHub download is approximately 0.95 GB.
 
-| Place | Try this | Watch for |
-|---|---|---|
-| Hampi | Press R, wait for the flashes, then play 1, 2, 3. Compare Standard and Intel AI. | Press F8 in practice to inspect the chosen exercise. The first correct melody is 1, 3, 2. |
-| Meghalaya | F6 → Two keepers → Orchard. Guide span 2, let time pass, mark span 1, choose Tend here and pass the bridge. | A second player inherits your bridge and can choose whether to follow your note. |
-| Nalanda | F6 → Nalanda → Enter. Move with Left/Right, jump with Up and slide with Down. | A 60-second pursuit with four seconds of margin at standard pace. |
+1. Use [Download R8 for Windows](https://github.com/VptrCipher/Six_Lost_Scrolls/archive/refs/heads/main.zip) or **Code → Download ZIP**.
+2. Extract the entire download to a short writable path such as `C:\Games`. Open the extracted folder that contains this README.
+3. Double-click [START GAME.cmd](START%20GAME.cmd). It assembles all nine package parts, verifies the assembled ZIP with SHA-256 and extracts the portable launcher. Leave the setup window open until it finishes.
+4. Choose **Explore AI Experience** for the judge demo or **Play game** for the campaign. Later launches can use `Six Lost Scrolls\Launchpad.exe` directly.
 
-Press **F7** for the Heritage Passport. Each of six regions has a guided workshop and a fresh unassisted challenge. Use **Session report → Evidence → Save evidence** to export a local JSON file. Open **Judge Desk.html** beside the launcher and select that file to explore results or print an activity.
+The first download contains the Electron runtime, the game assets, the OpenVINO runtime and the model. After extraction, the game and Chotu can run offline without Node.js, Git LFS, an API key or a separate model download. The launcher is unsigned. Follow the venue’s application policy. Keep the `Game` folder beside `Launchpad.exe` when moving the portable build to another laptop. Campaign and tour progress are stored separately on the machine.
 
-## Campaign controls
+## Three-minute judge demo
 
-| Key | Action |
-|---|---|
-| M, then P | Dadu’s Atlas, then powers and rewards |
-| E | Interact or cast a matching scroll in combat |
-| V / Q | Duel move guide / scroll wheel |
-| Esc | Pause or close a menu |
-| F11 | Toggle fullscreen |
-| Esc, Space or Enter | Skip a cinematic |
+Start in **Explore AI Experience**. On a laptop with media keys, use **Fn** with the function keys if needed. **F6** opens stops, **F7** opens the Heritage Passport, and **F8** opens the AI inspector or the decision trace inside practice.
 
-![Illustrated regional atlas](docs/R6/route0.jpg)
+| Time | Play it | What to watch |
+| --- | --- | --- |
+| **0:00–0:45** | In **Hampi**, press **R**, wait for the final flash and enter **1, 2, 3**. Compare **Standard** and **Intel AI**. In **Ask Chotu**, try **Which animal?** and **What order?** on the same attempt. Press **F8** in practice. | The first melody is **1, 3, 2**. The rules detect the same mistake in both modes. The trace shows what the model received, what it selected and which exercise is playing. **Switch exercise** gives the decision back to the player. |
+| **0:45–1:45** | **F6 → Two keepers · Pass the bridge → Orchard**. Ask about a root that stopped growing and a bridge that already reaches across. Then choose **Span 2 → Guide → Let time pass**. Mark **Span 1**, choose **Tend here** and **Pass the bridge**. | Compare guidance about a missing path with guidance about upkeep without changing the board. The next keeper sees the current bridge and your advice. |
+| **1:45–2:25** | Hand over the keyboard. The next keeper can choose **Span 1 → Tend** or try their own response. Open **Try another without help**, then visit **F7 → Session report → Evidence**. | The second player has a meaningful choice. The report distinguishes practice, first-attempt transfer and immediate recall. |
+| **2:25–3:00** | **F6 → Nalanda → Enter**. Move left or right, jump with **Up** or **Space**, and slide with **Down**. | The Last Run takes 60 seconds with a 64-second standard deadline. A collision costs 1.5 seconds and some lead. The full run needs another minute. |
 
-Choose **Collector duel** on the title screen for quick access. Use all six distinct scrolls in one phase to refill stamina and reset cooldowns once. The chase uses movement and timing alone.
+### The Bridge You Leave Behind
 
-## How Chotu works
+Choose **Orchard** to guide a gap or **School** to work on a route that needs care. The first keeper has two turns to guide, tend or let time pass, then leaves one marked instruction. The second keeper inherits the existing segments and has three turns to respond. A misleading note can stay on the board while the new keeper chooses a better action. You can share one keyboard, play both roles yourself or rewind the inherited turn to try a different decision.
 
-The game detects a mistake and prepares the relevant puzzle context. A separate worker runs a bundled INT8 TinyBERT cross-encoder through **Intel OpenVINO GenAI**. It ranks two authored teaching cues. Players can choose the other exercise, and game rules score their actions independently.
+On the same board, ask **“Why did the new root stop growing?”** and **“Why care for a bridge that already reaches across?”** Compare **Trace the tip** with **Return next season**. One exercise highlights guidance for new growth. The other focuses on returning to care for an existing span. Read the live result in the trace and try the other exercise if you want to compare. The inherited board remains available when you return from practice.
 
-Press **F8 outside practice** in the tour and wait for device selection. Use **Test local AI** for a 20-call check or **Compare 60 questions** for an authored comparison against two baselines. Read the worker on a successful call to identify the actual target. Timings measure reranking only. Fixed help remains available if inference fails. Inference works offline. External reference links can require a connection.
+![Inherited bridge board with a keeper's note on one span](docs/R5/inherited.jpg)
 
-## Troubleshooting
+*Earlier workshop capture showing the inherited board and note.*
 
-- **Incomplete download:** Check releases for R8.part01 through R8.part09. Download and extract a fresh copy if checksum verification fails.
-- **No launch:** Use a short path. Confirm you extracted the whole archive. If the game was prepared already, open Six Lost Scrolls\Launchpad.exe. Game\SixLostScrolls.exe is a direct gameplay fallback.
-- **No tour controls:** Choose Explore AI Experience and try Fn with the function keys. Campaign and tour use separate local profiles.
-- **Blank rendering:** Check WebGL 2 support and graphics drivers. Test the laptop before presenting.
+The workshop takes inspiration from living-root bridges in the Khasi and Jaintia Hills of Meghalaya, where communities guide the aerial roots of *Ficus elastica* over time. R8 compresses years into turns and uses fictional care symbols and board rules. The activity introduces the idea of ongoing care, while the Passport’s sources give learners a way to explore the practice in context. [Ludwig et al., Scientific Reports](https://pmc.ncbi.nlm.nih.gov/articles/PMC6706416/)
 
-## Developer guide
+## The adventure beyond the tour
 
-A normal clone also contains every game package part. From the repository root in Windows PowerShell, prepare the files without opening the launcher and rebuild the current R8 edition as follows.
+The full campaign gives each region a distinct interaction and a scroll power. The Heritage Passport also has six guided workshops, six fresh challenges and an immediate recall question for each region.
+
+| Region | What you practise | Scroll power |
+| --- | --- | --- |
+| **Hampi** | Identify resonating pillars and remember the melody | Echo Strike |
+| **Dholavira** | Route water and manage receiving capacity | Water Walker |
+| **Alappuzha** | Balance rowing rhythm, effort and the caller’s cue | Kalari Arts |
+| **Meghalaya** | Guide new growth and care for an inherited crossing | Root Call |
+| **Abhaneri** | Read stair connections and stop at the right water level | Puppet Strings |
+| **Konark** | Align a marker using the direction of a shadow | Sunbeam |
+
+Open **Dadu’s Atlas** with **M**, then **P** for powers and rewards. The title-screen **Collector duel** shortcut lets you inspect the fight directly. In the duel, **V** shows the move guide, **Q** opens the scroll wheel and **E** casts a matching power. Using six distinct scrolls in one phase restores stamina and clears cooldowns once. The concluding pursuit tests timing and movement. **Esc** pauses or skips a cinematic when one is playing. **F11** toggles fullscreen. [Campaign and controls guide](docs/START%20HERE.txt)
+
+## How Chotu uses Intel OpenVINO
+
+1. **The game detects the situation.** Puzzle rules identify the action and its outcome. The activity supplies two authored teaching cues and can include a short player question or a preset focus.
+2. **A local worker ranks the two cues.** Intel OpenVINO GenAI’s `TextRerankPipeline` runs a bundled INT8 build of `cross-encoder/ms-marco-TinyBERT-L-2-v2`. The model is pretrained and fixed during play. It scores the relevance of the prepared options.
+3. **The game opens the chosen exercise.** The trace shows the model’s choice and the exercise currently playing. The player can switch lessons. Puzzle rules continue to determine valid moves, completion, rewards and the independent challenge.
+4. **The experience continues with fixed guidance when needed.** **Standard** is the rule-based comparison mode. Fixed help remains available if the model cannot complete a request. Successful results report the worker used for inference.
+
+The Electron desktop layer passes requests between the game and a separate inference worker. Device selection evaluates compatible targets and may use CPU, eligible integrated graphics or NPU according to what is available and passes warm-up checks. Read the worker on a successful call to identify the device used on that laptop. Rendering and inference are reported separately. [Game integration](NalandaSource/build.cjs) · [Desktop worker broker](base/desktop/chotu.cjs) · [Ranking code](chotu/rank.cjs) · [Model manifest and licence](original/production/chotu/model/manifest.json)
+
+## Evidence and reproducibility
+
+### Run it on the judging laptop
+
+- **Check one decision.** Use **F8 inside practice** to inspect the situation, candidate selection, current exercise, reported worker and inference timing.
+- **Check repeatability.** Use **F8 outside practice → Test local AI** for 20 practice calls. For a longer comparison, use **Compare 60 questions**. This runs each authored question with both candidate orders.
+- **Export what happened.** Open **Session report → Evidence → Save evidence**. In the portable folder, open **Judge Desk.html** in a browser and select **Open session JSON**. The page reads the file locally and includes a printable classroom activity. Custom question text is excluded from the export. An export can include the processor name and gameplay results. [Judge Desk source](docs/Judge%20Desk.html) · [Sample session from R6](docs/R6/scripted-session.json)
+
+### Archived R8 development comparison
+
+The [R8 playbook](docs/R8-Demo-Playbook.md#6-numbers-the-judges-may-challenge) records a development run on an **AMD Ryzen 7 9700X CPU** with OpenVINO. Use a live call or export from the judging laptop when reporting its results.
+
+| Measurement | Archived result |
+| --- | ---: |
+| Move-only rule matched the expected cue | 30 / 60 (50%) |
+| TinyBERT matched the expected cue | 54 / 60 (90%) |
+| Keyword rules matched the expected cue | 59 / 60 (98.3%) |
+| Selection changed after reversing candidate order | 0 / 60 |
+| Incomplete candidate pairs | 0 / 60 |
+| Median first-order rerank time | 1.26 ms |
+| 95th-percentile first-order rerank time | 2.35 ms |
+
+The keyword baseline scored highest on this authored set. Its rules and questions were developed together, so the comparison measures cue matching on these particular examples. The reverse pass measures selection stability. Timings measure the rerank call and exclude startup, rendering and the full time a player waits for a visible response. [Question fixture](QA/questions.json) · [Evaluation code](QA/evaluate.js)
+
+### What the regression checks cover
+
+| Check | Inspectable evidence |
+| --- | --- |
+| Bridge rules | The test enumerates **54 reachable handoffs** and checks that each can be solved in at most three inheritor turns. It also checks rewind, note retention and the six guided and six transfer boards. [Rule test](QA/field-rules.cjs) |
+| Packaged learning flow | The desktop test exercises real model calls, all 12 activities, both bridge routes, changing guidance on the same board and local export. [Tour test](QA/field-desktop.cjs) |
+| Campaign, powers and films | Automated routes drive the six-region campaign. Targeted checks cover distinct power use, the cinematic player, skip controls and recovery. [Campaign replay](QA/campaign/play.cjs) · [Power checks](QA/powers.cjs) · [Film checks](QA/films.cjs) |
+| Local evidence viewer | The desk test checks report import, invalid input, layout and the printable lesson. [Desk test](QA/desk.cjs) |
+
+### What the educational evidence supports
+
+A judge or teacher can observe which exercise a player chose, what they did on an unfamiliar board on their first unassisted attempt and how they answered an immediate recall question. Those observations give concrete material for a discussion about growth and care. Classroom and museum use are proposed settings. Long-term learning gains and outcomes across a broader learner population still need a study. A useful next comparison would give groups the same activity time, vary fixed versus ranked help, and assess transfer with fresh questions and delayed recall. [Impact discussion in the playbook](docs/R8-Demo-Playbook.md#7-gameplay-social-impact-and-originality)
+
+## Package verification and source
+
+The [releases directory](releases/) contains `R8.part01` through `R8.part09`. Setup joins them in numeric order and checks the **assembled portable ZIP** before extraction. The expected SHA-256 is in the [checksum file](releases/The-Six-Lost-Scrolls-Nalanda-Windows-x64-R8.zip.sha256).
+
+```text
+700A1D59067F015A61FFB6CD286362FAA57E47524D9A1EF67BE1689C86CBF3CE
+```
+
+For a developer rebuild on Windows, use a clean checkout, Node.js 22 or 24, Windows PowerShell and the .NET Framework compiler. The first command prepares the bundled runtime. The build script then rebuilds the game archive, compiles the launcher and copies the local runtime into the portable folder.
 
 ```powershell
 & '.\START GAME.cmd' --prepare
 Copy-Item -Recurse -LiteralPath '.\Six Lost Scrolls\Game' -Destination '.\Nalanda Edition'
-node NalandaSource/build.cjs
 & '.\Build Windows.cmd'
 ```
 
-Use a clean checkout for the copy step. Building requires Node.js, Windows PowerShell and the .NET Framework compiler. For developer tests, install the root dev dependencies with npm install. Start with npm run test:powers and npm run test:campaign. Some checks require Chrome, Electron desktop access or saves produced by the campaign replay.
+Use `npm install` to install the root test dependency. `npm run test:powers` checks the powers and `npm run test:campaign` drives the packaged game. Run `npm run test:field` before `npm run test:desk` so the desk test can open a generated session. Use `npx playwright-core install chromium` for the browser-based checks.
 
-| Directory | Contents |
-|---|---|
-| original | Editable TypeScript adventure, art sources, Vite project and original tests. This earlier project is the foundation for R8. |
-| base | Packaged baseline and vendored dependencies used by the R8 builder |
-| NalandaSource | R8 game integration, launcher, learning activities, atlas, chase and player |
-| chotu | Model worker, authored hints, lessons and dependency lockfile |
-| Cinematics/Game | Eight required in-game WebM assets |
-| QA | Campaign replay, device checks, model evaluation and regression tests |
-| releases | Verified portable R8 package in nine parts and the original archive checksum |
-| docs | [Live demo guide](docs/R8-Demo-Playbook.md), [power guide](docs/R7-Guide.md) and historical QA notes |
+| Repository area | What it contains |
+| --- | --- |
+| [NalandaSource](NalandaSource/) | R8 integration, workshops, campaign overlays, cinematics, finale and Windows launcher |
+| [base](base/) and [original](original/) | Packaged game baseline and the earlier editable TypeScript project |
+| [chotu](chotu/) and [QA](QA/) | Local ranking worker, authored lessons, test fixtures and verification scripts |
+| [Cinematics/Game](Cinematics/Game/) | The eight in-game WebM files |
+| [docs](docs/) | Player instructions, evidence viewer, playbook and historical development evidence |
 
-The separate hackathon presentation, review movies and PDFs are excluded. Historical documents may reference local evidence files and older releases. Use the setup above for this version. Bundled dependencies and model assets retain their own licence terms. See [project licence](LICENSE).
+Project code is covered by the [project licence](LICENSE). Bundled model and third-party dependencies carry their own licence notices. Raw review movies and the separate presentation are outside this repository. The game includes its in-game cinematics.
+
+### Quick recovery
+
+- **Setup fails or the checksum differs.** Confirm all nine parts are present and extract the complete GitHub ZIP again to a short local path.
+- **No tour controls appear.** Return to the launcher and choose **Explore AI Experience**. Try **Fn + F6/F7/F8** on laptops with media keys.
+- **The AI worker is still starting.** Wait in the tour and check **F8** again. Use **Standard** to demonstrate fixed guidance while the worker starts.
+- **Judge Desk needs a file.** Select the JSON saved from **Evidence**. Use the copy beside `Launchpad.exe` for local review and printing.
