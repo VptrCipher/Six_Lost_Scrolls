@@ -29,7 +29,7 @@
 1. Use [Download R8 for Windows](https://github.com/VptrCipher/Six_Lost_Scrolls/archive/refs/heads/main.zip) or **Code → Download ZIP**.
 2. Extract the entire download to a short writable path such as `C:\Games`. Open the extracted folder that contains this README.
 3. Double-click [START GAME.cmd](START%20GAME.cmd). It assembles all nine package parts, verifies the assembled ZIP with SHA-256 and extracts the portable launcher. Leave the setup window open until it finishes.
-4. Choose **Explore AI Experience** for the interactive tour or **Play game** for the campaign. Later launches can use `Six Lost Scrolls\Launchpad.exe` directly.
+4. Choose **Explore AI Experience** for the interactive tour or **Play game** for the campaign. Later launches can use `Six Lost Scrolls\Launchpad.exe` directly. If setup fails, see [Quick recovery](#quick-recovery).
 
 The first download contains the Electron runtime, the game assets, the OpenVINO runtime and the model. After extraction, the game and Chotu can run offline without Node.js, Git LFS, an API key or a separate model download. The launcher is unsigned. Keep the `Game` folder beside `Launchpad.exe` when moving the portable build to another laptop. Campaign and tour progress are stored separately on the machine.
 
@@ -151,13 +151,13 @@ Use `npm install` to install the root test dependency. `npm run test:powers` che
 | [base](base/) and [original](original/) | Packaged game baseline and the earlier editable TypeScript project |
 | [chotu](chotu/) and [QA](QA/) | Local ranking worker, authored lessons, test fixtures and verification scripts |
 | [Cinematics/Game](Cinematics/Game/) | The eight in-game WebM files |
-| [docs](docs/) | Player instructions, local report viewer and archived development notes |.
+| [docs](docs/) | Player instructions, local report viewer and archived development notes |
 
 Project code is covered by the [project licence](LICENSE). Bundled model and third-party dependencies carry their own licence notices.
 
 ### Quick recovery
 
-- **Setup fails or the checksum differs.** Confirm all nine parts are present and extract the complete GitHub ZIP again to a short local path.
+- **Setup fails or the checksum differs.** Open the `releases` folder next to `START GAME.cmd` and check for `R8.part01` through `R8.part09`. If a part is missing or verification still fails, download the complete GitHub ZIP, extract it into a new writable folder such as `C:\Games\SixLostScrolls-R8`, and run `START GAME.cmd` from there.
 - **No tour controls appear.** Return to the launcher and choose **Explore AI Experience**. Try **Fn + F6/F7/F8** on laptops with media keys.
 - **The AI worker is still starting.** Wait in the tour and check **F8** again. Use **Standard** for fixed guidance while the worker starts.
 - **The report viewer needs a file.** Select the JSON saved from **Evidence**. Use the copy beside `Launchpad.exe` for local review and printing.
