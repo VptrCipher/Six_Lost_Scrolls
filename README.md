@@ -2,6 +2,10 @@
 
 **Nalanda Edition R8 · An offline Windows adventure**
 
+**[Windows release · The Six Lost Scrolls.exe (R3)](https://github.com/VptrCipher/Six_Lost_Scrolls/releases/tag/nalanda-r3-windows-exe)** · [Watch the game walkthrough](https://drive.google.com/file/d/11Hu76KFg3SOQEjVPGtlwEGr85rZy8xF5/view?usp=drive_link)
+
+**Running locally is recommended.** The game uses real-time controls and audio cues, and the bundled runtime lets gameplay and Chotu’s AI guidance work offline after setup. For the R8 features described below, follow the [R8 Windows setup](#run-r8-on-windows).
+
 **What do you leave behind for the next keeper?** Meera travels through six regions of India to recover six scrolls and rescue her grandfather. In Meghalaya, the person beside you inherits the living bridge you started, the care you deferred and the note you left. They decide whether to follow it. Chotu, a local AI guide powered by Intel OpenVINO GenAI, can help either player practise a specific idea before they act.
 
 [Download R8 for Windows](https://github.com/VptrCipher/Six_Lost_Scrolls/archive/refs/heads/main.zip) · [Explore the AI Experience](#explore-ai-experience) · [See how the code fits together](#how-the-code-fits-together) · [Diagnostics and testing](#diagnostics-and-testing)
