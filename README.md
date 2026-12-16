@@ -151,7 +151,7 @@ Use `npm install` to install the root test dependency. `npm run test:powers` che
 | [base](base/) and [original](original/) | Packaged game baseline and the earlier editable TypeScript project |
 | [chotu](chotu/) and [QA](QA/) | Local ranking worker, authored lessons, test fixtures and verification scripts |
 | [Cinematics/Game](Cinematics/Game/) | The eight in-game WebM files |
-| [docs](docs/) | Player instructions, local report viewer and archived development notes |
+| [docs](docs/) | Player instructions, local report viewer and archived development notes |.
 
 Project code is covered by the [project licence](LICENSE). Bundled model and third-party dependencies carry their own licence notices.
 
