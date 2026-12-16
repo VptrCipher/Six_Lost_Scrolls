@@ -2,7 +2,7 @@
 
 **Nalanda Edition R8 · An offline Windows adventure**
 
-**[Windows release · The Six Lost Scrolls.exe (R3)](https://github.com/VptrCipher/Six_Lost_Scrolls/releases/tag/nalanda-r3-windows-exe)** · [Watch the game walkthrough](https://drive.google.com/file/d/11Hu76KFg3SOQEjVPGtlwEGr85rZy8xF5/view?usp=drive_link)
+**[R8 Windows release · The-Six-Lost-Scrolls-R8.exe](https://github.com/VptrCipher/Six_Lost_Scrolls/releases/tag/nalanda-r8-windows-exe)** · [Watch the game walkthrough](https://drive.google.com/file/d/11Hu76KFg3SOQEjVPGtlwEGr85rZy8xF5/view?usp=drive_link)
 
 **Running locally is recommended.** The game uses real-time controls and audio cues, and the bundled runtime lets gameplay and Chotu’s AI guidance work offline after setup. For the R8 features described below, follow the [R8 Windows setup](#run-r8-on-windows).
 
