@@ -24,6 +24,8 @@
 
 ## Run R8 on Windows
 
+**Single-file option.** Download the Windows executable from the [R8 release](https://github.com/VptrCipher/Six_Lost_Scrolls/releases/tag/nalanda-r8-windows-exe) and double-click it. The first launch extracts the game files automatically.
+
 **Requirements** — Windows 10 or 11 x64, WebGL 2, .NET Framework 4.x and about 5 GB free for setup. The complete GitHub download is approximately 0.95 GB.
 
 1. Use [Download R8 for Windows](https://github.com/VptrCipher/Six_Lost_Scrolls/archive/refs/heads/main.zip) or **Code → Download ZIP**.
