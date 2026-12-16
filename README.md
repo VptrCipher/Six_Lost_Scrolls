@@ -2,13 +2,13 @@
 
 **Nalanda Edition R8 · An offline Windows adventure**
 
-**[Windows release · The Six Lost Scrolls.exe (R3)](https://github.com/VptrCipher/Six_Lost_Scrolls/releases/tag/nalanda-r3-windows-exe)** · [Watch the game walkthrough](https://drive.google.com/file/d/11Hu76KFg3SOQEjVPGtlwEGr85rZy8xF5/view?usp=drive_link)
+**[Download The Six Lost Scrolls R8 for Windows (.exe)](https://github.com/VptrCipher/Six_Lost_Scrolls/releases/download/nalanda-r8-windows-exe/The-Six-Lost-Scrolls-R8.exe)** · [Watch the game walkthrough](https://drive.google.com/file/d/11Hu76KFg3SOQEjVPGtlwEGr85rZy8xF5/view?usp=drive_link)
 
 **Running locally is recommended.** The game uses real-time controls and audio cues, and the bundled runtime lets gameplay and Chotu’s AI guidance work offline after setup. For the R8 features described below, follow the [R8 Windows setup](#run-r8-on-windows).
 
 **What do you leave behind for the next keeper?** Meera travels through six regions of India to recover six scrolls and rescue her grandfather. In Meghalaya, the person beside you inherits the living bridge you started, the care you deferred and the note you left. They decide whether to follow it. Chotu, a local AI guide powered by Intel OpenVINO GenAI, can help either player practise a specific idea before they act.
 
-[Download R8 for Windows](https://github.com/VptrCipher/Six_Lost_Scrolls/archive/refs/heads/main.zip) · [Explore the AI Experience](#explore-ai-experience) · [See how the code fits together](#how-the-code-fits-together) · [Diagnostics and testing](#diagnostics-and-testing)
+[Windows setup](#run-r8-on-windows) · [Explore the AI Experience](#explore-ai-experience) · [See how the code fits together](#how-the-code-fits-together) · [Diagnostics and testing](#diagnostics-and-testing)
 
 ![Meera running toward the Last Library in Nalanda](docs/R6/pursuit.jpg)
 
@@ -24,16 +24,16 @@
 
 ## Run R8 on Windows
 
-**Single-file option.** Download the Windows executable from the [R8 release](https://github.com/VptrCipher/Six_Lost_Scrolls/releases/tag/nalanda-r8-windows-exe) and double-click it. The first launch extracts the game files automatically.
+**Single-file option.** Download the [R8 Windows executable](https://github.com/VptrCipher/Six_Lost_Scrolls/releases/download/nalanda-r8-windows-exe/The-Six-Lost-Scrolls-R8.exe) and double-click it. The first launch extracts the game files automatically.
 
-**Requirements** — Windows 10 or 11 x64, WebGL 2, .NET Framework 4.x and about 5 GB free for setup. The complete GitHub download is approximately 0.95 GB.
+**Requirements** — Windows 10 or 11 x64, WebGL 2, .NET Framework 4.x and about 5 GB free for setup. The repository ZIP is approximately 0.95 GB.
 
-1. Use [Download R8 for Windows](https://github.com/VptrCipher/Six_Lost_Scrolls/archive/refs/heads/main.zip) or **Code → Download ZIP**.
+1. Use [Download the repository ZIP](https://github.com/VptrCipher/Six_Lost_Scrolls/archive/refs/heads/main.zip) or **Code → Download ZIP**.
 2. Extract the entire download to a short writable path such as `C:\Games`. Open the extracted folder that contains this README.
 3. Double-click [START GAME.cmd](START%20GAME.cmd). It assembles all nine package parts, verifies the assembled ZIP with SHA-256 and extracts the portable launcher. Leave the setup window open until it finishes.
 4. Choose **Explore AI Experience** for the interactive tour or **Play game** for the campaign. Later launches can use `Six Lost Scrolls\Launchpad.exe` directly. If setup fails, see [Quick recovery](#quick-recovery).
 
-The first download contains the Electron runtime, the game assets, the OpenVINO runtime and the model. After extraction, the game and Chotu can run offline without Node.js, Git LFS, an API key or a separate model download. The launcher is unsigned. Keep the `Game` folder beside `Launchpad.exe` when moving the portable build to another laptop. Campaign and tour progress are stored separately on the machine.
+The repository ZIP contains the Electron runtime, the game assets, the OpenVINO runtime and the model. After extraction, the game and Chotu can run offline without Node.js, Git LFS, an API key or a separate model download. The launcher is unsigned. Keep the `Game` folder beside `Launchpad.exe` when moving the portable build to another laptop. Campaign and tour progress are stored separately on the machine.
 
 ## Explore AI Experience
 
